@@ -1,0 +1,12 @@
+# Documentation (exclude root README)
+*.md
+!/README.md
+
+# PowerShell scripts
+*.ps1
+
+# Environment variables (may contain secrets)
+.env
+
+# Runtime volumes (models, vectors — large and reproducible)
+volumes/

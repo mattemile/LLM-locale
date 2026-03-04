@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker --version)",
+      "Bash(docker compose version)",
+      "Bash(docker-compose --version)",
+      "Bash(docker info --format '{{.OperatingSystem}} | CPUs: {{.NCPU}} | Memory: {{.MemTotal}}')",
+      "Bash(docker info --format '{{json .Runtimes}}')",
+      "Bash(python -c \"import sys,json; r=json.load\\(sys.stdin\\); print\\(''nvidia runtime:'', ''nvidia'' in r\\)\")",
+      "Bash(docker info)",
+      "Bash(node --version)",
+      "Bash(npm --version)",
+      "Bash(powershell -Command \"Get-CimInstance Win32_PhysicalMemory | Measure-Object -Property Capacity -Sum | Select-Object @{N=''RAM_GB'';E={[math]::Round\\($_.Sum/1GB,1\\)}}\")",
+      "Bash(powershell -Command \"\\(Get-CimInstance Win32_ComputerSystem\\).TotalPhysicalMemory / 1GB\")",
+      "Bash(powershell -Command \"Get-CimInstance Win32_VideoController | Select-Object Name, AdapterRAM | Format-List\")",
+      "Bash(powershell -Command \"Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors | Format-List\")",
+      "Bash(docker pull ollama/ollama)",
+      "Bash(docker pull chromadb/chroma)",
+      "Bash(docker pull redis:alpine)",
+      "Bash(pip index versions langchain)",
+      "Bash(pip index versions langchain-ollama)",
+      "Bash(pip index versions chromadb)"
+    ]
+  }
+}

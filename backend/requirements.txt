@@ -1,0 +1,23 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.12
+
+# LangChain ecosystem — 0.3.x series, all compatible with langchain-core 0.3.x
+# langchain e langchain-community rimossi: non usati direttamente nel codice
+langchain-ollama==0.3.10
+langchain-chroma==0.2.0
+langchain-text-splitters==0.3.0
+
+# PDF processing
+pypdf==5.1.0
+
+# Vector DB client — must match chromadb/chroma Docker image version
+chromadb==0.5.23
+
+# Cache
+redis==5.2.0
+
+# Utils
+pydantic==2.9.0
+python-dotenv==1.0.1
+httpx==0.27.2
