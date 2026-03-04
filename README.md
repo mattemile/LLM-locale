@@ -1,4 +1,10 @@
-# DocuChat — Chatbot RAG Locale
+  # DocuChat — Chatbot RAG Locale
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker)
+![License](https://img.shields.io/badge/License-MIT-green)
+![LLM](https://img.shields.io/badge/LLM-Mistral%207B-orange)
 
 Chatta con i tuoi documenti PDF usando un'infrastruttura AI completamente locale. Nessun cloud, nessuna API key, nessun dato che lascia il tuo computer.
 
