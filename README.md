@@ -58,27 +58,6 @@ Chatta con i tuoi documenti PDF usando un'infrastruttura AI completamente locale
 
 ---
 
-## Primo avvio
-
-```bash
-# 1. Naviga nella cartella del progetto
-cd c:\_TEST\Docker\LLM-locale
-
-# 2. Avvia tutti i servizi (build immagini + download modelli al primo avvio)
-.\start.ps1
-
-# Il primo avvio richiede 5-10 minuti:
-# - Docker costruisce le immagini backend e frontend
-# - Ollama scarica mistral (~4.1 GB) e nomic-embed-text (~270 MB)
-
-# 3. Apri il browser
-http://localhost:3000
-```
-
-In alternativa usa il collegamento sul desktop: `start.bat` in `C:\Users\Mileva\Desktop\PRJ\LLM-local\`
-
----
-
 ## Endpoint API
 
 | Metodo | Endpoint | Descrizione |
